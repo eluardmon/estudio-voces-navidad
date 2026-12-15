@@ -6,7 +6,7 @@ La promesa que iluminó la noche — Dirección general: Eluard.
 
 Aplicación web para los nueve participantes, con los textos y la dirección vocal extraídos del guion Word aprobado para este reparto. 89 intervenciones originales: 87 individuales y dos colectivas (cada participante graba ambas); total 105 WAV esperados. Cada usuario tiene un enlace privado, sin crear cuenta. El director puede escuchar, descargar individualmente o descargar un ZIP por participante y retirar grabaciones si se deben repetir.
 
-El audio se captura desde el navegador y se convierte a WAV PCM, mono, 44.100 Hz, 16 bits. Máximo 45 segundos por toma. El nombre se asigna automáticamente, por ejemplo `E01_V02_Julissa_Maria_viajera_M01.wav`. El participante puede escuchar, descartar, volver a grabar, descargar una copia, enviar, retirar o reemplazar su grabación. Se mantiene una sola toma enviada por código y participante. Los borradores sin enviar se guardan en el navegador cuando IndexedDB está disponible, pero no se sincronizan entre dispositivos. Si no se puede guardar el borrador, se indica en pantalla; conviene descargarlo antes de salir.
+El audio se captura desde el navegador y se convierte a WAV PCM, mono, 44.100 Hz, 16 bits. Máximo 45 segundos por toma. El nombre se asigna automáticamente, por ejemplo `E01_V02_Ivaneska_Maria_viajera_M01.wav`. El participante puede escuchar, descartar, volver a grabar, descargar una copia, enviar, retirar o reemplazar su grabación. Se mantiene una sola toma enviada por código y participante. Los borradores sin enviar se guardan en el navegador cuando IndexedDB está disponible, pero no se sincronizan entre dispositivos. Si no se puede guardar el borrador, se indica en pantalla; conviene descargarlo antes de salir.
 
 ## 2. Publicación (recomendada: GitHub + Netlify)
 
@@ -56,3 +56,7 @@ Netlify tiene un plan Free con límite de créditos; revisa el consumo en tu cue
 Verificaciones realizadas en desarrollo: 89 intervenciones y 105 asignaciones comprobadas; pruebas automatizadas de autenticación, aislamiento entre participantes, carga, reemplazo, borrado, validación WAV y generación ZIP con almacenamiento simulado. No se ha desplegado a tu cuenta y no se ha probado el micrófono real ni Netlify Blobs en producción. El entorno de prueba bloqueó la navegación local automatizada, por lo que debes ejecutar la prueba del paso 4 antes de repartir enlaces.
 
 Documentación oficial: https://docs.netlify.com/deploy/create-deploys/ · https://docs.netlify.com/build/data-and-storage/netlify-blobs/ · https://docs.netlify.com/build/functions/environment-variables/ · https://www.netlify.com/pricing/
+
+## Actualización de reparto (v1.0.1)
+
+Ivaneska interpreta a María viajera (20 diálogos y dos colectivos). Julissa interpreta al Consejero, Mensajero y Pastor 1 (8 diálogos y dos colectivos). Los demás personajes y códigos no cambian. Si el sitio ya está publicado, descarga las grabaciones existentes antes de actualizar. Los enlaces privados siguen siendo válidos si se conserva ADMIN_PASSWORD. Los archivos ya enviados para personajes reasignados no se trasladan a la nueva persona; deben grabarse de nuevo. Las demás grabaciones permanecen en el mismo almacenamiento.
